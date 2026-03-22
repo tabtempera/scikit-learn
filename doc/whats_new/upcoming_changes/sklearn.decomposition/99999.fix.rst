@@ -1,0 +1,3 @@
+- Add an early validation for ``algorithm='omp'`` in :func:`decomposition.sparse_encode`
+  when ``n_nonzero_coefs > n_components``, raising a clearer ``ValueError``.
+  By :user:`tabtempera`.
